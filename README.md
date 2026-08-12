@@ -6,6 +6,9 @@ A real-time, voice-first AI desktop assistant powered by the Google Gemini Live 
 
 ---
 
+<img width="1228" height="911" alt="Screenshot 2026-08-13 013441" src="https://github.com/user-attachments/assets/09afb0b4-4fe8-4173-84a1-a1e0682790ed" />
+
+
 ## ✨ Features
 
 - **Real-time voice conversation** — continuous mic streaming to Gemini Live, low-latency spoken responses (no push-to-talk required).
